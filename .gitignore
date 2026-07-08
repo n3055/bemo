@@ -1,0 +1,5 @@
+tmp/
+models/
+*.wav
+*.pcm
+.env
