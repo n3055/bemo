@@ -44,6 +44,8 @@
 
           gnumake
 
+          piper-tts
+
         ];
 
       };
